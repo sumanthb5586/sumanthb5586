@@ -2,7 +2,7 @@
 
 # Sumanth Reddy
 
-### DATA ENGINEERING
+<p><strong>DATA ENGINEERING</strong></p>
 
 Python · SQL · pandas · PySpark
 
@@ -15,24 +15,32 @@ Python · SQL · pandas · PySpark
 
 ---
 
-### About
+## About
 
 My focus is **data engineering**: transforming raw data into structured, usable datasets with Python, SQL, pandas, and PySpark. I value readable code, clear transformation logic, and reliable data workflows.
 
-### Technical focus
+## Featured repository
+
+### [SQL_Practice — SQL for Data Engineering](https://github.com/sumanthb5586/SQL_Practice)
+
+MySQL examples covering querying, transformation, analytics, and data quality. Explore joins, CTEs, window functions, and an incremental order-loading example.
+
+[Explore the SQL](https://github.com/sumanthb5586/SQL_Practice#script-guide) · [View execution screenshots](https://github.com/sumanthb5586/SQL_Practice#execution-screenshots)
+
+## Technical focus
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### SQL & Data Transformation
+### SQL & Data Transformation
 
 Joins, aggregations, subqueries, CTEs, and window functions. A focus on clear query logic and consistent results.
 
 </td>
 <td width="50%" valign="top">
 
-#### Python & Data Processing
+### Python & Data Processing
 
 File processing, data cleaning, missing values, and dataset transformations with Python and pandas.
 
@@ -41,14 +49,14 @@ File processing, data cleaning, missing values, and dataset transformations with
 <tr>
 <td width="50%" valign="top">
 
-#### PySpark
+### PySpark
 
 DataFrames, filtering, joins, and aggregations for distributed data processing.
 
 </td>
 <td width="50%" valign="top">
 
-#### Data Quality
+### Data Quality
 
 Attention to schemas, null values, duplicate records, and validation of transformed datasets.
 
@@ -56,7 +64,7 @@ Attention to schemas, null values, duplicate records, and validation of transfor
 </tr>
 </table>
 
-### Tools & Technologies
+## Tools & Technologies
 
 **Languages** &nbsp; Python · SQL  
 **Data processing** &nbsp; pandas · PySpark  
